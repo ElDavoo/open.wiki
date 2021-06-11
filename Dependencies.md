@@ -10,7 +10,7 @@
 
 `sudo cpan install Module::Package::Au`
 
-4. Download, build and install st-prove .
+4. If you want tests, Download, build and install st-prove .
 
 `cd`  
 `git clone https://github.com/ElDavoo/tapx-harness-socialtext.git`  
