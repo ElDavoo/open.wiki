@@ -33,5 +33,5 @@ SocialText Open is an open-source variant of SocialText.
 It was launched in [2006](https://web.archive.org/web/20210611144730/https://www.zdnet.com/article/socialtext-launches-its-commercial-open-source-wiki/)
 and supposedly abandoned in 2011, [as is the latest code that could be found on the internet.](https://github.com/Raffesmind/open).
 
-The latest version is release-4.7.0.20-1 . If you have a more recent version, let me know!
+The latest version found on the internet is release-4.7.0.20-1 . If you have a more recent version, let me know!
 
