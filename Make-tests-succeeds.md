@@ -7,4 +7,6 @@ Ensuring that tests succeed is a good sign the software may work.
 
 `mkdir ../socialtext-reports`
 
-2. TODo
+2. move the "t" folder out of the nlw folder and into the socialtext-reports folder.
+
+`mv t ../socialtext-reports`
