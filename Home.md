@@ -62,4 +62,7 @@ This repository **does not want** to host source code that was not supposed to b
 
 # Good, where do we start ?
 
-TODO
+Satisfy the [prerequisites](https://github.com/ElDavoo/open/wiki/Prerequisites).
+
+After that install the dependencies.
+
