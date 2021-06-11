@@ -5,7 +5,15 @@
 
 Please replace the hostname and address when appropriate.
 
-2. Compile.
+2. Allow user access
+sudo nano /etc/postgresql/11/main/pg_hba.conf
+local   template1   nlw                      trust
+local   NLW         nlw                      trust
+
+Note that these lines must come _before_ this line in the standard Debian
+pg_hba.conf:
+
+    local   all         all                      ident sameuser
 
 `make`
 
