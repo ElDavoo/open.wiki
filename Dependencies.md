@@ -10,7 +10,16 @@
 
 `sudo cpan install Module::Package::Au`
 
-4. Download this repository.
+4. Download, build and install st-prove .
+
+`cd`  
+`git clone https://github.com/ElDavoo/tapx-harness-socialtext.git`  
+`cd tapx-harness-socialtext`  
+`make`  
+`sudo make install`  
+
+
+5. Download this repository.
 
 `git clone --depth 1 -b restoration https://github.com/ElDavoo/open.git`
 
