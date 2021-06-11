@@ -28,7 +28,4 @@ NOTE: All development takes place on branch **restoration**, which is the defaul
 All the other branches are untouched.
 
 
-After all dependencies have been installed, you may proceed to the compilation and install guide.
-
-At the moment, [this is the guide.](https://web.archive.org/web/20210428190929/https://saturn.ffzg.hr/rot13/index.cgi?socialtext_open_wiki_install)  
-I will try to rewrite it, TODO
+After all dependencies have been installed, you may proceed to the[compilation and install guide.](https://github.com/ElDavoo/open/wiki/Installation)
