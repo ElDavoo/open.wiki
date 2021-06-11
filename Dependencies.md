@@ -4,7 +4,7 @@
 
 2. Install apt deps.
 
-`sudo apt install git build-essential libscalar-defer-perl  libmodule-package-perl postgresql` 
+`sudo apt install git build-essential libscalar-defer-perl libparams-validate-perl libmodule-package-perl postgresql` 
 
 3. Install cpan deps.
 
