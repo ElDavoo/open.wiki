@@ -4,8 +4,10 @@
 
 2. Install apt deps.
 
-`sudo apt install gettext git build-essential libscalar-defer-perl libdbi-perl
- libemail-valid-perl
+`sudo apt install gettext git build-essential 
+ libscalar-defer-perl libdbd-pg-perl libdatetime-perl 
+ libdbi-perl
+ libemail-valid-perl libexception-class-perl libfile-slurp-perl 
  libparams-validate-perl libmodule-package-perl libyaml-perl postgresql` 
 
 3. Install cpan deps.
