@@ -32,6 +32,12 @@ If you have a more recent version, let me know!
 
 [Please annoy the developers. Let them know your needs!](https://web.archive.org/web/20210611151104/https://code.socialtext.net/groups/socialtext/group_members)
 
+## Can I use the "SocialText" name for my product? Is SocialText a trademark?
+
+I guess it's registered? Please ask SocialText, not me.
+
+
+
 # Why are you doing this?
 
 A friend of a friend used to host content on the free socialtext.net managed socialtext hosting.  
@@ -51,6 +57,8 @@ Maaaaaaybe I'm gonna fix bugs if that's easy.
 
 **No.** This repository is not official nor supported by the businesses listed above.  
 This repository **does not want** to host source code that was not supposed to be open.
+
+
 
 # Good, where do we start ?
 
