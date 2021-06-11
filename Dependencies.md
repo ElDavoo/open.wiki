@@ -4,11 +4,11 @@
 
 2. Install apt deps.
 
-`sudo apt install git build-essential` 
+`sudo apt install git build-essential libscalar-defer-perl  libmodule-package-perl` 
 
 3. Install cpan deps.
 
-`sudo cpan install Scalar::Defer inc::Module::Package`
+`sudo cpan install Module::Package::Au`
 
 4. Download this repository.
 
