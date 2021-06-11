@@ -5,14 +5,14 @@
 2. Install apt deps.
 
 `sudo apt install gettext git build-essential 
- libscalar-defer-perl libdbd-pg-perl libdatetime-perl 
+ libbsd-resource-perl libscalar-defer-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl
- libemail-valid-perl libexception-class-perl libfile-slurp-perl 
- libparams-validate-perl libmodule-package-perl libyaml-perl postgresql` 
+ libemail-valid-perl libexception-class-perl libfile-slurp-perl liblist-moreutils-perl libipc-run-perl
+ libparams-validate-perl libmodule-package-perl  libtemplate-perl libyaml-perl postgresql svtools` 
 
 3. Install cpan deps.
 
-`sudo cpan install Module::Package::Au`
+`sudo cpan install Module::Package::Au Encode::HanConvert `
 
 4. If you want tests, Download, build and install st-prove .
 
