@@ -18,7 +18,8 @@
 
 `cd`  
 `git clone https://github.com/ElDavoo/tapx-harness-socialtext.git`  
-`cd tapx-harness-socialtext`  
+`cd tapx-harness-socialtext` 
+`perl Makefile.PL `
 `make`  
 `sudo make install`  
 
