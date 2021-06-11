@@ -8,7 +8,7 @@
 
 3. Install cpan deps.
 
-`sudo cpan install Scalar::Defer`
+`sudo cpan install Scalar::Defer inc::Module::Package`
 
 4. Download this repository.
 
