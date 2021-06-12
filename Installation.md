@@ -13,12 +13,12 @@ Add:
 `local   NLW         nlw                      trust`  
 Before everything else in the file  
 
-3. Create postgres databases
+3. Create postgres databases  
 `sudo -u postgres createuser nlw`  
-`sudo -u postgres createdb -O nlw NLW`  
-??`sudo -u postgres createdb -O template1 template1`  
+`sudo -u postgres createdb -O nlw NLW`    
 `sudo -u postgres createuser test`  
 `sudo -u postgres createdb -O test NLW_test_testing`  
+``   
 
 4. Restart postgresql
 `sudo systemctl restart postgresql`  
