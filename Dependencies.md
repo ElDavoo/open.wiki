@@ -8,7 +8,7 @@
  libbsd-resource-perl libscalar-defer-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl
  libemail-valid-perl libexception-class-perl libfile-slurp-perl libguard-perl liblist-moreutils-perl libipc-run-perl
- libparams-validate-perl libmodule-package-perl  libtemplate-perl libyaml-perl postgresql svtools` 
+ libparams-validate-perl libmodule-package-perl  libtemplate-perl libyaml-perl mecab-jumandic postgresql svtools` 
 
 3. Install cpan deps.
 
