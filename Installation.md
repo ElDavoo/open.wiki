@@ -1,9 +1,9 @@
 1. Configure the system.
 
 `cd open/nlw/`
-`./configure --socialtext-open 1 --hostname=example.com --server-admin you@example.com --support-address suppyou@example.com`
+`ST_SRC_DIR=../../ ./configure --socialtext-open 1 --hostname=example.com --server-admin you@example.com --support-address suppyou@example.com`
 
-Please replace the hostname and address when appropriate.
+Please replace the hostname and address when appropriate. I also advise you to set ST_SRC_DIR to an absolute path.  
 
 2. Allow user access
 
