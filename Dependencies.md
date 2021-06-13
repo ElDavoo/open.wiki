@@ -15,7 +15,7 @@
 
 3. Install cpan deps.
 
-`sudo cpan install Module::Package::Au Encode::HanConvert Digest::SHA1 Email::Send Template::Plugin::FillInForm `  
+`sudo cpan Module::Package::Au Encode::HanConvert Digest::SHA1 Email::Send Template::Plugin::FillInForm WikiText::Socialtext::Parser`  
 
 4. If you want tests, Download, build and install st-prove .
 
