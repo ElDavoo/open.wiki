@@ -7,7 +7,10 @@
 `sudo apt install gettext git build-essential 
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libclone-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl libdigest-sha-perl 
- libemail-valid-perl libexception-class-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl libipc-run-perl
+ libemail-valid-perl libexception-class-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl
+ libipc-run-perl libemail-mime-perl
+ libmldbm-perl libemail-messageid-perl
+
  libmoose-perl libparams-validate-perl libmethod-signatures-simple-perl libmodule-package-perl  libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic postgresql svtools`  
 
 3. Install cpan deps.
