@@ -1,7 +1,7 @@
-1. Configure the system.
+1. Configure the system.  
 
-`cd open/nlw/`
-`ST_SRC_BASE=../../ ./configure --socialtext-open 1 --hostname=example.com --server-admin you@example.com --support-address suppyou@example.com`
+`cd open/nlw/`  
+`ST_SRC_BASE=../../ ./configure --socialtext-open 1 --hostname=example.com --server-admin you@example.com --support-address suppyou@example.com`  
 
 Please replace the hostname and address when appropriate. I also advise you to set ST_SRC_DIR to an absolute path.  
 
@@ -11,16 +11,18 @@ Please replace the hostname and address when appropriate. I also advise you to s
 Add:  
 `local   template1   nlw                      trust`  
 `local   NLW         nlw                      trust`  
+` `  
 Before everything else in the file  
 
 3. Create postgres databases  
-`sudo -u postgres createuser nlw`  
+`sudo -u postgres createuser --superuser --createdb --no-createrole nlw`
+`sudo -u postgres psql template1 -c 'CREATE LANGUAGE plpgsql'`
 `sudo -u postgres createdb -O nlw NLW`    
 `sudo -u postgres createuser test`  
 `sudo -u postgres createdb -O test NLW_test_testing`  
-``   
+` `   
 
-4. Restart postgresql
+4. Restart postgresql  
 `sudo systemctl restart postgresql`  
 
 
