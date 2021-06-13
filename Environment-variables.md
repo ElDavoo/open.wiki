@@ -1,0 +1,3 @@
+In some steps, you may need to setup env variables by hand.
+ST_CURRENT is the parent of the "nlw" folder, e.g. is the root folder of the git repository. So, if you are into /home/user/socialtext/nlw/ , ST_CURRENT must be /home/user/socialtext/ .  
+ST_SRC_DIR is the parent of "ST_CURRENT", e.g. the parent of the root folder of the git repository. So, if the nlw director is in /home/user/socialtext/, ST_SRC_DIR must be /home/user/.  
