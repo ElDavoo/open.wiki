@@ -5,7 +5,7 @@
 2. Install apt deps.
 
 `sudo apt install gettext git build-essential 
- libbsd-resource-perl libscalar-defer-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
+ libbsd-resource-perl libscalar-defer-perl libclass-field-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl
  libemail-valid-perl libexception-class-perl libfile-slurp-perl libguard-perl liblist-moreutils-perl libipc-run-perl
  libmoose-perl libparams-validate-perl libmethod-signatures-simple-perl libmodule-package-perl  libtemplate-perl libyaml-perl mecab-jumandic postgresql svtools` 
