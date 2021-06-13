@@ -26,7 +26,7 @@
 
 5. Download this repository.
 
-`git clone --depth 1 -b restoration https://github.com/ElDavoo/open.git`
+`git clone --depth 1 -b restoration https://github.com/ElDavoo/open.git` socialtext
 
 
 NOTE: All development takes place on branch **restoration**, which is the default.  
