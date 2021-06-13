@@ -9,8 +9,7 @@
  libdbi-perl libdigest-sha-perl 
  libemail-valid-perl libexception-class-perl libfile-map-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl
  libipc-run-perl libemail-mime-perl
- libmldbm-perl libemail-messageid-perl
-
+ libmldbm-perl libemail-messageid-perl  
  libmoose-perl libparams-validate-perl libfile-chdir-perl
  libmethod-signatures-simple-perl libmodule-package-perl libossp-uuid-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic postgresql svtools`  
 
