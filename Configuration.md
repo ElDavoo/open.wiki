@@ -15,9 +15,9 @@ Add:
 Before everything else in the file  
 
 3. Create postgres databases  
-`sudo -u postgres createuser --superuser --createdb --no-createrole nlw`
-`sudo -u postgres psql template1 -c 'CREATE LANGUAGE plpgsql'`
-`sudo -u postgres createdb -O nlw NLW`    
+`sudo -u postgres createuser --superuser --createdb --no-createrole nlw`  
+`sudo -u postgres psql template1 -c 'CREATE LANGUAGE plpgsql'`  
+`sudo -u postgres createdb -O nlw NLW`  
 `sudo -u postgres createuser test`  
 `sudo -u postgres createdb -O test NLW_test_testing`  
 ` `   
