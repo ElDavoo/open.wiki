@@ -8,11 +8,11 @@
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libclone-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl libdigest-sha-perl 
  libemail-valid-perl libexception-class-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl libipc-run-perl
- libmoose-perl libparams-validate-perl libmethod-signatures-simple-perl libmodule-package-perl  libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic postgresql svtools` 
+ libmoose-perl libparams-validate-perl libmethod-signatures-simple-perl libmodule-package-perl  libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic postgresql svtools`  
 
 3. Install cpan deps.
 
-`sudo cpan install Module::Package::Au Encode::HanConvert Digest::SHA1 Email::Send Template::Plugin::FillInForm `
+`sudo cpan install Module::Package::Au Encode::HanConvert Digest::SHA1 Email::Send Template::Plugin::FillInForm `  
 
 4. If you want tests, Download, build and install st-prove .
 
@@ -22,15 +22,14 @@
 `perl Makefile.PL `
 `make`  
 `sudo make install`  
-
+` `  
 
 5. Download this repository.
 
-`git clone --depth 1 -b restoration https://github.com/ElDavoo/open.git socialtext`
-
+`git clone --depth 1 -b restoration https://github.com/ElDavoo/open.git socialtext`  
 
 NOTE: All development takes place on branch **restoration**, which is the default.  
 All the other branches are untouched.
 
 
-After all dependencies have been installed, you may proceed to the[compilation and install guide.](https://github.com/ElDavoo/open/wiki/Installation)
+After all dependencies have been installed, you may proceed to [configure the system.](https://github.com/ElDavoo/open/wiki/Configuration)
