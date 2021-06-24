@@ -10,7 +10,7 @@
  libemail-valid-perl libexception-class-perl libev-perl libfile-map-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl libmoosex-singleton-perl libhtml-prettyprinter-perl libxml-feed-perl libhttp-parser-xs-perl 
  libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl 
  libmldbm-perl libemail-messageid-perl  libtie-ixhash-perl  
- libmoose-perl libparams-validate-perl libfile-chdir-perl libmoosex-attributehelpers-perl libmoosex-strictconstructor-perl libtext-autoformat-perl librest-application-perl 
+ libmoose-perl libparams-validate-perl libfile-chdir-perl libanyevent-http-perl libmoosex-attributehelpers-perl libmoosex-strictconstructor-perl libtext-autoformat-perl librest-application-perl 
  libmethod-signatures-simple-perl libmodule-package-perl libossp-uuid-perl librtf-writer-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic perl-doc postgresql svtools`  
 
 3. Install cpan deps.
