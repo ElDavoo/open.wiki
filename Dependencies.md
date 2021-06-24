@@ -6,7 +6,7 @@
 
 `sudo apt install gettext git build-essential feersum libapache-session-wrapper-perl 
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libanyevent-perl libclone-perl libcoro-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
- libdbi-perl libdigest-sha-perl  libdata-pageset-perl libfile-cache-perl 
+ libdbi-perl libdigest-sha-perl  libdata-pageset-perl
  libemail-valid-perl libexception-class-perl libev-perl libfile-map-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl libmoosex-singleton-perl libhtml-prettyprinter-perl libhttp-parser-xs-perl 
  libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl 
  libmldbm-perl libemail-messageid-perl  libtie-ixhash-perl  
@@ -15,7 +15,7 @@
 
 3. Install cpan deps.
 
-`sudo cpan Module::Package::Au Encode::HanConvert Digest::SHA1 Email::Send Judy::1 Template::Plugin::FillInForm WikiText::Socialtext::Parser MooseX::AttributeInflate TheSchwartz::Moosified::Utils Time::Duration::Object`  
+`sudo cpan Module::Package::Au Cache::FileCache Encode::HanConvert Digest::SHA1 Email::Send Judy::1 Template::Plugin::FillInForm WikiText::Socialtext::Parser MooseX::AttributeInflate TheSchwartz::Moosified::Utils Time::Duration::Object`  
 `sudo cpan force install AnyEvent::Worker Socialtext::Resting`  
 4. If you want tests, Download, build and install st-prove .
 
