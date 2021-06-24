@@ -4,7 +4,7 @@
 
 2. Install apt deps.
 
-`sudo apt install gettext git build-essential  libapache-session-wrapper-perl 
+`sudo apt install gettext git build-essential feersum libapache-session-wrapper-perl 
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libclone-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl libdigest-sha-perl  libdata-pageset-perl 
  libemail-valid-perl libexception-class-perl libev-perl libfile-map-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl libmoosex-singleton-perl libhtml-prettyprinter-perl 
