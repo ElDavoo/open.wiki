@@ -1,5 +1,5 @@
 `make`
-
+alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"
 3. TODO
 
 Look, ma! Many guides!
