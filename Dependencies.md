@@ -16,7 +16,7 @@
 3. Install cpan deps.
 
 `sudo cpan Module::Package::Au Cache::FileCache Encode::HanConvert Digest::SHA1 Email::Send Judy::1 Template::Plugin::FillInForm WikiText::Socialtext::Parser MooseX::AttributeInflate TheSchwartz::Moosified::Utils Time::Duration::Object `  
-`sudo cpan force install AnyEvent::Worker Socialtext::Resting REST::Google::Search`  
+`sudo cpan -fi AnyEvent::Worker Socialtext::Resting REST::Google::Search`  
 4. If you want tests, Download, build and install st-prove .
 
 `cd`  
