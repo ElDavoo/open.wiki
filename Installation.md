@@ -1,6 +1,7 @@
 `make`
-alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"
-3. TODO
+alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"  
+ ST_CURRENT=/home/socialtext/socialtext/ make install  
+run it FOUR TIMES.
 
 Look, ma! Many guides!
 [1](https://web.archive.org/web/20210428190929/https://saturn.ffzg.hr/rot13/index.cgi?socialtext_open_wiki_install)
