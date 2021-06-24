@@ -8,7 +8,7 @@
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libclone-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl 
  libdbi-perl libdigest-sha-perl  libdata-pageset-perl 
  libemail-valid-perl libexception-class-perl libfile-map-perl libfile-slurp-perl libguard-perl libhtml-truncate-perl liblist-moreutils-perl liblog-dispatch-perl libmoosex-singleton-perl 
- libipc-run-perl libemail-mime-perl libhtml-scrubber-perl 
+ libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl 
  libmldbm-perl libemail-messageid-perl  libtie-ixhash-perl  
  libmoose-perl libparams-validate-perl libfile-chdir-perl libmoosex-strictconstructor-perl libtext-autoformat-perl librest-application-perl 
  libmethod-signatures-simple-perl libmodule-package-perl libossp-uuid-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic postgresql svtools`  
