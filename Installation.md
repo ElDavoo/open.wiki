@@ -1,7 +1,8 @@
-`make`
-alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"  
- ST_CURRENT=/home/socialtext/socialtext/ make install  
-run it FOUR TIMES.
+1) `make`  
+2) Delete existing user accounts (DANGER)  
+`alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"`  
+3) `ST_CURRENT=/home/socialtext/socialtext/ make install`  
+Run it FOUR TIMES. It will fail three times.  
 
 Look, ma! Many guides!
 [1](https://web.archive.org/web/20210428190929/https://saturn.ffzg.hr/rot13/index.cgi?socialtext_open_wiki_install)
