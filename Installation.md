@@ -1,7 +1,7 @@
 1) `make`  
 2) Delete existing user accounts (DANGER)  
 `alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"`  
-3) `ST_CURRENT=/home/socialtext/socialtext/ make install`  
+3) As root, `ST_CURRENT=/home/socialtext/socialtext/ make install`  
 Run it FOUR TIMES. It will fail three times.  
 
 Look, ma! Many guides!
