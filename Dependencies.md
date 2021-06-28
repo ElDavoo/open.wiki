@@ -4,8 +4,6 @@
 
 2. Install apt deps.
 
-Manually install libv8-3.14-dev  
-
 `sudo apt install gettext git build-essential feersum imagemagick libapache-session-wrapper-perl 
  libbsd-resource-perl libscalar-defer-perl libclass-field-perl libanyevent-perl libclone-perl libcoro-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl libv8-dev 
  libdbi-perl libdigest-sha-perl  libdata-pageset-perl libjson-any-perl 
@@ -17,8 +15,8 @@ Manually install libv8-3.14-dev
 
 3. Install cpan deps.
 
-`sudo cpan Module::Package::Au Cache::FileCache Encode::HanConvert Digest::SHA1 Email::Send Jemplate Judy::1 Template::Plugin::FillInForm WikiText::Socialtext::Parser MooseX::AttributeInflate TheSchwartz::Moosified::Utils Time::Duration::Object PerlIO::via::Logger JavaScript::V8`  
-`sudo cpan -fi AnyEvent::Worker Socialtext::Resting REST::Google::Search`  
+`sudo cpan Module::Package::Au Cache::FileCache Encode::HanConvert Digest::SHA1 Email::Send Judy::1 Template::Plugin::FillInForm WikiText::Socialtext::Parser MooseX::AttributeInflate TheSchwartz::Moosified::Utils Time::Duration::Object PerlIO::via::Logger`  
+`sudo cpan -fi AnyEvent::Worker Socialtext::Resting REST::Google::Search Jemplate`  
 4. If you want tests, Download, build and install st-prove .
 
 `cd`  
