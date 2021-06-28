@@ -1,8 +1,9 @@
-1) `make`  
-2) Delete existing user accounts (DANGER)  
-`alias dua="sudo -u postgres psql -d NLW -c 'DELETE FROM \"Account\";'"`  
-3) As root, `ST_CURRENT=/home/socialtext/socialtext/ make install`  
-Run it FOUR TIMES. It will fail three times.  
+1) `make` 
+ 
+sudo chmod 777 /var/www/socialtext  
+mkdir /var/www/socialtext/attachments  
+sudo chmod 777 /var/www/socialtext/attachments  
+`sudo make install`   
 
 Look, ma! Many guides!
 [1](https://web.archive.org/web/20210428190929/https://saturn.ffzg.hr/rot13/index.cgi?socialtext_open_wiki_install)
