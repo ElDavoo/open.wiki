@@ -11,7 +11,7 @@
  libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl 
  libmldbm-perl libemail-messageid-perl  libtie-ixhash-perl  
  libmoose-perl libparams-validate-perl libfile-chdir-perl libanyevent-http-perl libmoosex-attributehelpers-perl libmoosex-strictconstructor-perl libtext-autoformat-perl librest-application-perl 
- libmethod-signatures-simple-perl libmodule-package-perl libossp-uuid-perl librtf-writer-perl libsql-abstract-limit-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic nginx perl-doc postgresql svtools`  
+ libmethod-signatures-simple-perl libmodule-package-perl libossp-uuid-perl libperl-dev librtf-writer-perl libsql-abstract-limit-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic nginx perl-doc postgresql svtools`  
 
 3. Install cpan deps.
 
