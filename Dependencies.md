@@ -22,6 +22,8 @@ For ubuntu 08.04
 `sudo cpan -fi AnyEvent::Worker Socialtext::Resting REST::Google::Search Jemplate HTML::WikiConverter
 HTML::WikiConverter::Socialtext`  
 
+sudo cpan SMUELLER/ExtUtils-ParseXS-3.11.tar.gz  
+
 4. sudo npm install -g coffee-script@1.1.3 optimist zappa jsdom@4.0.0 jquery@1.6.3 async
 4. If you want tests, Download, build and install st-prove .
 
