@@ -11,7 +11,7 @@
  libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl libnet-ldap-perl 
  libmldbm-perl libemail-messageid-perl  libtie-ixhash-perl  libmethod-signatures-perl 
  libmoose-perl libparams-validate-perl libfile-chdir-perl libanyevent-http-perl libmoosex-attributehelpers-perl libmoosex-strictconstructor-perl libtext-autoformat-perl librest-application-perl 
- libmethod-signatures-simple-perl libmodule-package-perl libserver-starter-perl libossp-uuid-perl libperl-dev librtf-writer-perl libsql-abstract-limit-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic nginx perl-doc postgresql svtools`  
+ libmethod-signatures-simple-perl libmodule-package-perl libserver-starter-perl libossp-uuid-perl libperl-dev librtf-writer-perl libsql-abstract-limit-perl libtemplate-perl liburi-fromhash-perl libyaml-perl mecab-jumandic nginx npm perl-doc postgresql svtools`  
 
 For ubuntu 08.04  
 `sudo apt-get install gettext git build-essential imagemagick libapache-session-wrapper-perl libbsd-resource-perl libclone-perl libdbd-pg-perl libdatetime-perl libdatetime-format-pg-perl libdbi-perl libdigest-sha-perl libjson-any-perl libgdbm-dev libemail-valid-perl libexception-class-perl libfile-slurp-perl liblist-moreutils-perl liblog-dispatch-perl libxml-feed-perl libipc-run-perl libemail-mime-perl libhtml-scrubber-perl libimager-perl libmldbm-perl libemail-messageid-perl libtie-ixhash-perl libmoose-perl libparams-validate-perl libfile-chdir-perl libtext-autoformat-perl libossp-uuid-perl libperl-dev libsql-abstract-limit-perl libtemplate-perl libyaml-perl mecab-jumandic nginx perl-doc postgresql svtools`  
